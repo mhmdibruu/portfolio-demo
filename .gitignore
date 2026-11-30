@@ -1,0 +1,5 @@
+# Only publish the website itself. Everything else stays on this computer.
+*
+!.gitignore
+!index.html
+!README.md
